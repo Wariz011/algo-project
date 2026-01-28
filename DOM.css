@@ -1,0 +1,260 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display:flex;
+    flex-direction:column;
+    gap:30px
+}
+.registeration-content{
+    width:500px;
+    margin:0 auto;
+    border:2px solid black;
+    padding:50px;
+    margin-top:40px;
+    background-color:blanchedalmond;
+}
+.registeration-header{
+    text-align: center;
+    margin-bottom:10px;
+}
+.registeration-heading{
+    margin-bottom:10px
+}
+.form-control{
+    display:flex;
+    flex-direction:column;
+    gap:6px
+}
+.results{
+    display:flex;
+    flex-direction:column;
+    gap:6px
+}
+.error{
+    border:1px solid black;
+    background-color:red;
+    color:white;
+    padding:6px;
+    display:none;
+}
+.success{
+    border:1px solid black;
+    background-color:green;
+    color:white;
+    padding:6px;
+    display:none;
+}
+#input{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    text-transform: capitalize;
+}
+#user-input{
+    width:100%;
+    padding:6px;
+    text-transform: capitalize;
+}
+#email-input{
+    width:100%;
+    padding:6px;
+    text-transform: capitalize;
+}
+#messages-input{
+    padding:6px;
+    text-transform: capitalize;
+}
+#submit-button{
+    width:100%;
+    padding:6px;
+}
+.login-content{
+    width:500px;
+    margin:0 auto;
+    border:2px solid hotpink;
+    padding:60px;
+    background-color:rgba(220, 20, 60, 0.418);
+}
+.login-heading{
+    margin-bottom:40px;
+    text-align: center;
+    color:white;
+}
+.login-control{
+    display:flex;
+    flex-direction:column;
+    gap:10px
+}
+.error-login{
+    border:1px solid black;
+    border:none;
+    padding:6px;
+    background-color:red;
+    display:none;
+}
+.success-login{
+    border:1px solid black;
+    border:none;
+    padding:6px;
+    background-color:green;
+    display:none;
+}
+.form{
+    display:flex;
+    flex-direction:column;
+    gap:20px
+}
+#login-username{
+width:100%;
+padding:6px;
+}
+#login-password{
+    width:100%;
+    padding:6px;
+}
+#login-button{
+    width:100%;
+    padding:6px
+}
+.product-content{
+    width:500px;
+    margin:0 auto;
+    border:2px solid crimson;
+    background-color:brown;
+    padding:60px
+}
+.product-heading{
+    text-align: center;
+    color:burlywood;
+}
+#product{
+    margin-bottom:70px;
+}
+.product-form{
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+}
+.error-product{
+    border:1px solid black;
+    padding:6px;
+    background-color:red;
+    display:none;
+}
+.success-product{
+    border:1px solid black;
+    padding:6px;
+    background-color:green;
+    display:none;
+}
+.product-result{
+    display:flex;
+    flex-direction:column;
+    gap:10px
+}
+.quantity{
+    display:flex;
+    flex-direction:column;
+    gap:10px
+}
+#quantity-input{
+    width:100%;
+    padding:6px;
+}
+#button-type{
+    width:100%;
+    padding:6px;
+}
+.newsletter-content{
+    width:500px;
+    margin:0 auto;
+    background-color:gray;
+    border:2px solid black;
+    padding:60px;
+}
+.newsletter-heading{
+    margin-bottom:20px;
+    text-align:center;
+}
+.informers{
+    display:flex;
+    flex-direction:column;
+    gap:10px
+}
+.error-informer{
+    border:1px solid white;
+    background-color:red;
+    color:white;
+    padding:6px;
+    display:none;
+}
+.success-informer{
+    border:1px solid white;
+    background-color:green;
+    color:white;
+    padding:6px;
+    display:none;
+}
+.form-body{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+#user-email{
+    padding:6px;
+    width:100%;
+}
+#subscribe-button{
+    padding:6px;
+    width:100%
+}
+.ranking-content{
+    width:500px;
+    margin:0 auto;
+    padding:60px;
+    display: flex;
+    flex-direction:column;
+    gap:50px;
+    border:2px solid cornflowerblue;
+    background-color: cadetblue;
+}
+.button-informer{
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+    margin-bottom:20px;
+}
+.error-btn{
+    border:1px solid black;
+    padding:6px;
+    width:100%;
+    background-color:red;
+    display:none;
+}
+.success-btn{
+    border:1px solid black;
+    padding:6px;
+    width:100%;
+    background-color:green;
+    display:none;
+}
+.ranking-heading{
+    text-align:center;
+}
+.ranking-form{
+    display:flex;
+    gap:17px;
+    justify-content:center;
+    margin-bottom:40px;
+}
+.message{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+#submitBtn{
+    padding:6px
+}
